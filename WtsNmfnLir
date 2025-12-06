@@ -1,0 +1,19 @@
+import random
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(20)]
+
+# Print the list
+print(random_list)
+
+# Sort the list in ascending order
+random_list.sort()
+
+# Print the sorted list
+print(random_list)
+
+# Filter out even numbers from the list
+filtered_list = [num for num in random_list if num % 2 == 0]
+
+# Print the filtered list
+print(filtered_list)
